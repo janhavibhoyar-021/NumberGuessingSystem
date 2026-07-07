@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Start Page</title>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="container">
+            <h1>Number Guessing Game</h1>
+            <p class="subtitle">
+                Guess a Number Between <b>1</b> to <b>100</b>
+            </p>
+            
+            <form action="guessing" method="post">
+                <input required type="text"
+                       name="guess"
+                       min="1"
+                       max="100"
+                       placeholder="Enter your Guess">
+                
+                <button type="submit">Guess Number</button>
+            </form>
+        </div>
+    </body>
+</html>

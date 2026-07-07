@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'poppins', sans-serif;
+}
+/* Animated Gradient background*/
+
+body{
+    height: 100 vh;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    background:linear-gradient(-45deg,#6a11cb,#2575fc,#00c9ff,#92fe9d);
+    background-size: 400% 400%;
+    animation: gradient 10s ease infinite;
+}
+
+/* Background animation */
+@keyframes gradient{
+    0%{
+        background-position:0% 50%;
+    }
+    
+    50%{
+        background-position: 50% 100%;
+    }
+    
+    100%{
+        background-position : 0% 50%;
+    }
+}
+
+/* Glass card*/
+
+.container{
+    margin-top: 150px;
+    width: 420px;
+    padding:45px;
+    border-radius: 20px;
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(18px);
+    border: 1px solid rgba(255,255,255,.3);
+    box-shadow:0 8px 32px rgba(0,0,0,.3);
+    text-align: center;
+    animation: popup .8s ease;
+}
+
+/* card animation*/
+@keyframe popup{
+    from{
+        transform:translateY(40px);
+        opacity:0;
+    }
+    to{
+        transform:translateY(0px);
+        opacity:1;
+    }
+}
+
+h1{
+    color: white;
+    margin-bottom: 15px;
+    font-size: 34px;
+}
+.subtitle{
+    color: white;
+    margin-bottom: 30px;
+    font-size: 17px;
+}
+/*Input Box*/
+input{
+    width: 100%;
+    padding: 15px;
+    border:none;
+    border-radius: 10px;
+    outline: none;
+    font-size: 18px;
+    margin-bottom: 20px;
+    transition: .3s;
+}
+
+input:focus{
+ transform: scale(1.03s);
+ box-shadow: 0 0 15px white;
+
+}
+
+/*Button*/
+button{
+     width:100%;
+     padding:15px;
+     border:none;
+     border-radius:10px;
+     font-size:18px;
+     background:white;
+     color:#2575fc;
+     cursor:pointer;
+     font-weight:bold;
+     transition: .3s;
+}
+
+/*button hover*/
+button:hover{
+    transform: translateY(-4px);
+    background:#2575fc;
+    color: white;
+    box-shadow: 0 10px 20px rgba(0,0,0, .3);
+}
+/*button click*/
+button:active{
+    transform:scale(.97);
+}
+
+/* mobile responsive*/
+
+@media(max-width:500px){
+    .container{
+        width: 90%;
+        padding: 30px;
+    }
+    
+    h1{
+        font-size: 28px;
+    }
+}
